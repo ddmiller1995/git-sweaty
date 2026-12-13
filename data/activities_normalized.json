@@ -8838,5 +8838,18 @@
     "start_date_local": "2026-12-08T15:34:53Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 43055.2,
+    "elevation_gain": 531.0,
+    "id": "21324634228",
+    "moving_time": 8396.0,
+    "name": "Thrilla",
+    "raw_activity_type": "Ride",
+    "raw_type": "GravelRide",
+    "start_date_local": "2026-12-12T11:14:07Z",
+    "type": "GravelRide",
+    "year": 2026
   }
 ]
