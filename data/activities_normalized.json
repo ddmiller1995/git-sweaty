@@ -8864,5 +8864,18 @@
     "start_date_local": "2026-12-14T18:09:48Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-17",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21383773412",
+    "moving_time": 4910.0,
+    "name": "Afternoon Rock Climb",
+    "raw_activity_type": "RockClimbing",
+    "raw_type": "RockClimbing",
+    "start_date_local": "2026-12-17T16:22:32Z",
+    "type": "RockClimbing",
+    "year": 2026
   }
 ]

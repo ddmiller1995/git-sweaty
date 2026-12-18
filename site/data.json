@@ -6137,6 +6137,15 @@
       "type": "WeightTraining",
       "url": "https://www.strava.com/activities/21349372249",
       "year": 2026
+    },
+    {
+      "date": "2026-12-17",
+      "hour": 16,
+      "name": "Afternoon Rock Climb",
+      "subtype": "RockClimbing",
+      "type": "RockClimbing",
+      "url": "https://www.strava.com/activities/21383773412",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -11534,6 +11543,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1823.0
+        },
+        "2026-12-17": {
+          "activity_ids": [
+            "21383773412"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 4910.0
         }
       },
       "Run": {
@@ -12135,7 +12153,7 @@
       }
     }
   },
-  "generated_at": "2026-12-17T19:30:16.119530+00:00",
+  "generated_at": "2026-12-18T19:27:17.754486+00:00",
   "goals": {
     "count": 200,
     "distance": 1609344.0,
