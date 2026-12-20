@@ -8877,5 +8877,18 @@
     "start_date_local": "2026-12-17T16:22:32Z",
     "type": "RockClimbing",
     "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 24178.5,
+    "elevation_gain": 0.0,
+    "id": "21403832629",
+    "moving_time": 3101.0,
+    "name": "Peloton - 51 min Entertainment Ride",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-19T14:31:55Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]

@@ -6146,6 +6146,15 @@
       "type": "RockClimbing",
       "url": "https://www.strava.com/activities/21383773412",
       "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 14,
+      "name": "Peloton - 51 min Entertainment Ride",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21403832629",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -11181,6 +11190,15 @@
           "distance": 14356.0,
           "elevation_gain": 0.0,
           "moving_time": 1800.0
+        },
+        "2026-12-19": {
+          "activity_ids": [
+            "21403832629"
+          ],
+          "count": 1,
+          "distance": 24178.5,
+          "elevation_gain": 0.0,
+          "moving_time": 3101.0
         }
       },
       "RockClimbing": {
@@ -12153,7 +12171,7 @@
       }
     }
   },
-  "generated_at": "2026-12-19T18:59:13.897608+00:00",
+  "generated_at": "2026-12-20T19:00:04.402452+00:00",
   "goals": {
     "count": 200,
     "distance": 1609344.0,
