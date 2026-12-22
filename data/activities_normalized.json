@@ -8890,5 +8890,31 @@
     "start_date_local": "2026-12-19T14:31:55Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-21",
+    "distance": 14973.5,
+    "elevation_gain": 0.0,
+    "id": "21426305656",
+    "moving_time": 1800.0,
+    "name": "30 min 2010s Hip Hop Ride with Ally Love",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-21T15:51:57Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-21",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21426471892",
+    "moving_time": 818.0,
+    "name": "Afternoon Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-21T16:39:08Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
