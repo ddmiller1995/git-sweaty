@@ -6173,6 +6173,15 @@
       "type": "WeightTraining",
       "url": "https://www.strava.com/activities/21426471892",
       "year": 2026
+    },
+    {
+      "date": "2026-12-23",
+      "hour": 9,
+      "name": "Date ride",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21448111327",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -11226,6 +11235,15 @@
           "distance": 14973.5,
           "elevation_gain": 0.0,
           "moving_time": 1800.0
+        },
+        "2026-12-23": {
+          "activity_ids": [
+            "21448111327"
+          ],
+          "count": 1,
+          "distance": 44617.1,
+          "elevation_gain": 232.0,
+          "moving_time": 7337.0
         }
       },
       "RockClimbing": {
@@ -12207,7 +12225,7 @@
       }
     }
   },
-  "generated_at": "2026-12-23T20:23:41.243725+00:00",
+  "generated_at": "2026-12-24T20:26:17.946478+00:00",
   "goals": {
     "count": 200,
     "distance": 1609344.0,
