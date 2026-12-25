@@ -6182,6 +6182,15 @@
       "type": "Ride",
       "url": "https://www.strava.com/activities/21448111327",
       "year": 2026
+    },
+    {
+      "date": "2026-12-24",
+      "hour": 16,
+      "name": "Afternoon Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21459659393",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -12174,6 +12183,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 818.0
+        },
+        "2026-12-24": {
+          "activity_ids": [
+            "21459659393"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2469.0
         }
       },
       "Workout": {
@@ -12225,7 +12243,7 @@
       }
     }
   },
-  "generated_at": "2026-12-24T20:26:17.946478+00:00",
+  "generated_at": "2026-12-25T20:22:21.260977+00:00",
   "goals": {
     "count": 200,
     "distance": 1609344.0,
