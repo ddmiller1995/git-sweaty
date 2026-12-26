@@ -8942,5 +8942,31 @@
     "start_date_local": "2026-12-24T16:03:00Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 11160.2,
+    "elevation_gain": 140.0,
+    "id": "21467152246",
+    "moving_time": 1997.0,
+    "name": "Christmas cruising",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-25T13:19:57Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-26",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21476233506",
+    "moving_time": 1097.0,
+    "name": "Morning Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-26T08:59:07Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
