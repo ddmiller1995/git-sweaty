@@ -6204,7 +6204,7 @@
     {
       "date": "2026-12-26",
       "hour": 8,
-      "name": "Morning Weight Training",
+      "name": "Morning upper body",
       "subtype": "WeightTraining",
       "type": "WeightTraining",
       "url": "https://www.strava.com/activities/21476233506",
@@ -12279,7 +12279,7 @@
       }
     }
   },
-  "generated_at": "2026-12-26T19:15:27.281800+00:00",
+  "generated_at": "2026-12-27T19:23:04.076958+00:00",
   "goals": {
     "count": 200,
     "distance": 1609344.0,
