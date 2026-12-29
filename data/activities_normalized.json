@@ -8968,5 +8968,18 @@
     "start_date_local": "2026-12-26T08:59:07Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 32205.6,
+    "elevation_gain": 124.0,
+    "id": "21500003481",
+    "moving_time": 5146.0,
+    "name": "Morning Ride",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-28T08:20:50Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
