@@ -6231,7 +6231,7 @@
     {
       "date": "2026-12-31",
       "hour": 12,
-      "name": "Lunch Ride",
+      "name": "Ate shit on my birthday",
       "subtype": "Ride",
       "type": "Ride",
       "url": "https://www.strava.com/activities/21538783716",
@@ -12333,7 +12333,7 @@
       }
     }
   },
-  "generated_at": "2026-12-31T21:10:19.571229+00:00",
+  "generated_at": "2027-01-01T21:33:03.811457+00:00",
   "goals": {
     "count": 200,
     "distance": 1609344.0,
@@ -12434,6 +12434,7 @@
     2023,
     2024,
     2025,
-    2026
+    2026,
+    2027
   ]
 }
